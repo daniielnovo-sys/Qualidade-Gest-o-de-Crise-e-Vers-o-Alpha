@@ -1,0 +1,1 @@
+# Qualidade-Gest-o-de-Crise-e-Vers-o-Alpha
